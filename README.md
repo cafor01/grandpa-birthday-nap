@@ -8,10 +8,11 @@ A warm, flat-color 1024x1024 illustration: Grandpa is fast asleep in his big red
 armchair, serene with closed eyes, an open snoring mouth, slipped glasses, a
 tilted party hat and hands folded on his belly. Three thick Z strokes rise from
 his head. Around him the family throws his surprise birthday: on the left a
-woman tiptoes in with a two-layer cake and five lit candles; on the right a man
-freezes mid-confetti-throw with one hand over his mouth and wide eyes. Bunting,
-corner balloon bunches, a wooden floor and a rug complete the scene. No text
-appears except the three Z shapes.
+woman tiptoes in, leaning toward Grandpa with a two-layer cake and five lit
+candles, her mouth wide open in a shout; on the right a man freezes
+mid-confetti-throw with wide eyes and a vertical index finger pressed to his
+lips in a "shh". Bunting, corner balloon bunches, a wooden floor and a rug
+complete the scene. No text appears except the three Z shapes.
 
 ## Run
 

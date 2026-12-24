@@ -315,52 +315,53 @@ def draw_woman(c):
     c.se(184, 834, 42, 14, (86, 48, 58), ow=7)
     c.poly([(98, 836), (92, 850), (112, 848)], (86, 48, 58))
     c.poly([(154, 830), (148, 844), (168, 842)], (86, 48, 58))
-    # dress
-    c.sp([(106, 444), (176, 444), (198, 690), (78, 690)], PURPLE, ow=9)
+    # dress, leaning toward Grandpa and the cake
+    c.sp([(118, 444), (188, 444), (198, 690), (78, 690)], PURPLE, ow=9)
     c.line(88, 668, 190, 668, 9, PINK)
-    c.circle(140, 468, 8, YELLOW); c.circle(140, 496, 8, YELLOW)
+    c.circle(150, 470, 8, YELLOW); c.circle(152, 498, 8, YELLOW)
     # hair bun and face
-    c.se(98, 342, 28, 26, (112, 68, 44), ow=8)
-    c.se(138, 366, 52, 46, (112, 68, 44), ow=9)
-    c.se(148, 386, 42, 44, SKIN, ow=8)
-    c.se(188, 392, 10, 9, SKIN, ow=5)
+    c.se(110, 342, 28, 26, (112, 68, 44), ow=8)
+    c.se(150, 366, 52, 46, (112, 68, 44), ow=9)
+    c.se(160, 386, 42, 44, SKIN, ow=8)
+    c.se(200, 392, 10, 9, SKIN, ow=5)
     # party hat
-    c.sp([(122, 282), (98, 344), (174, 332)], TEAL, ow=8)
-    c.circle(128, 314, 8, YELLOW); c.circle(148, 326, 7, YELLOW)
-    c.se(122, 278, 14, 14, YELLOW, ow=6)
-    # wide eyes, raised brows, small O mouth
-    for ex, ey, er in ((158, 374, 13), (180, 374, 11)):
+    c.sp([(134, 282), (110, 344), (186, 332)], TEAL, ow=8)
+    c.circle(140, 314, 8, YELLOW); c.circle(160, 326, 7, YELLOW)
+    c.se(134, 278, 14, 14, YELLOW, ow=6)
+    # wide eyes, raised brows, wide open shouting mouth
+    for ex, ey, er in ((170, 374, 13), (192, 374, 11)):
         c.se(ex, ey, er, er + 2, WHITE, ow=5)
         c.circle(ex + 4, ey + 2, 5, OUT)
-    c.stroke([(148, 356), (160, 350), (170, 354)], 6, OUT)
-    c.stroke([(177, 353), (185, 351), (191, 355)], 6, OUT)
-    c.se(176, 408, 8, 10, (92, 38, 44), ow=4)
-    c.ellipse(150, 402, 10, 6, PINK)
+    c.stroke([(160, 356), (172, 350), (182, 354)], 6, OUT)
+    c.stroke([(189, 353), (197, 351), (203, 355)], 6, OUT)
+    c.se(190, 409, 13, 15, (92, 38, 44), ow=5)
+    c.ellipse(190, 418, 8, 6, PINK)
+    c.ellipse(162, 402, 10, 6, PINK)
     # far sleeve reaching behind the cake
-    arm_far = [(176, 466), (252, 540), (320, 606)]
+    arm_far = [(188, 466), (255, 540), (330, 606)]
     c.stroke(arm_far, 40, OUT); c.stroke(arm_far, 24, PURPLE)
-    # big two-layer cake
-    c.se(232, 618, 106, 14, (236, 228, 214), ow=7)
-    c.sr(150, 538, 314, 616, 12, (244, 154, 170), ow=8)
-    c.sr(172, 486, 292, 544, 12, (253, 224, 146), ow=8)
-    for x, y, r, col in [(180, 590, 8, WHITE), (216, 590, 8, WHITE), (252, 590, 8, WHITE),
-                         (288, 590, 8, WHITE), (190, 560, 7, YELLOW), (232, 560, 7, YELLOW),
-                         (274, 560, 7, YELLOW), (198, 512, 7, TEAL), (232, 512, 7, TEAL),
-                         (266, 512, 7, TEAL)]:
+    # big two-layer cake, carried toward Grandpa
+    c.se(242, 618, 106, 14, (236, 228, 214), ow=7)
+    c.sr(160, 538, 324, 616, 12, (244, 154, 170), ow=8)
+    c.sr(182, 486, 302, 544, 12, (253, 224, 146), ow=8)
+    for x, y, r, col in [(190, 590, 8, WHITE), (226, 590, 8, WHITE), (262, 590, 8, WHITE),
+                         (298, 590, 8, WHITE), (200, 560, 7, YELLOW), (242, 560, 7, YELLOW),
+                         (284, 560, 7, YELLOW), (208, 512, 7, TEAL), (242, 512, 7, TEAL),
+                         (276, 512, 7, TEAL)]:
         c.circle(x, y, r, col)
     candle_cols = [TEAL, RED, PURPLE, PINK, TEAL]
-    for i, x in enumerate((190, 211, 232, 253, 274)):
+    for i, x in enumerate((200, 221, 242, 263, 284)):
         c.sr(x - 6, 450, x + 6, 492, 4, candle_cols[i], ow=4)
         c.se(x, 438, 7, 12, YELLOW, ow=4)
         c.ellipse(x, 442, 3, 6, (240, 130, 50))
     # near sleeve and hands holding platter
-    arm_near = [(112, 462), (88, 556), (138, 612)]
+    arm_near = [(124, 462), (96, 556), (144, 612)]
     c.stroke(arm_near, 40, OUT); c.stroke(arm_near, 24, PURPLE)
-    c.se(150, 616, 18, 16, SKIN, ow=7)
-    c.se(322, 612, 18, 16, SKIN, ow=7)
+    c.se(156, 616, 18, 16, SKIN, ow=7)
+    c.se(332, 612, 18, 16, SKIN, ow=7)
     for dy in (-6, 4):
-        c.line(134, 614 + dy, 148, 616 + dy, 4, OUT)
-        c.line(326, 610 + dy, 340, 608 + dy, 4, OUT)
+        c.line(140, 614 + dy, 154, 616 + dy, 4, OUT)
+        c.line(336, 610 + dy, 350, 608 + dy, 4, OUT)
 
 
 def draw_man(c):
@@ -391,14 +392,18 @@ def draw_man(c):
     c.stroke([(816, 365), (828, 358), (839, 365)], 7, OUT)
     c.stroke([(848, 362), (860, 357), (872, 363)], 7, OUT)
     c.se(814, 404, 10, 9, (226, 164, 120), ow=5)
-    # mouth and hand clapped over it
-    c.se(828, 428, 12, 9, (92, 38, 44), ow=5)
-    arm_mouth = [(808, 474), (780, 534), (812, 462)]
+    # mouth and vertical index finger pressed on lips ("shh")
+    c.se(828, 427, 13, 10, (92, 38, 44), ow=5)
+    c.ellipse(828, 432, 8, 4, PINK)
+    arm_mouth = [(808, 474), (782, 534), (806, 464)]
     c.stroke(arm_mouth, 46, OUT); c.stroke(arm_mouth, 32, BLUE)
-    c.se(823, 432, 27, 26, (226, 164, 120), ow=7)
-    for dx in (-12, 0, 12):
-        c.line(823 + dx, 412, 823 + dx, 430, 5, OUT)
-    c.se(845, 444, 11, 9, (226, 164, 120), ow=5)
+    c.se(806, 464, 25, 23, (226, 164, 120), ow=7)
+    c.stroke([(796, 456), (806, 464), (798, 472)], 5, OUT)
+    c.stroke([(812, 455), (820, 464), (814, 474)], 5, OUT)
+    c.se(830, 456, 11, 9, (226, 164, 120), ow=5)
+    c.stroke([(820, 452), (828, 416), (829, 400)], 21, OUT)
+    c.stroke([(820, 452), (828, 416), (829, 400)], 11, (226, 164, 120))
+    c.se(829, 398, 9, 11, (226, 164, 120), ow=5)
     # red party hat
     c.sp([(890, 286), (838, 346), (926, 336)], RED, ow=9)
     c.circle(886, 316, 9, YELLOW); c.circle(870, 332, 7, YELLOW)
@@ -406,13 +411,13 @@ def draw_man(c):
 
 
 def draw_confetti(c):
-    bits = [(768, 286, RED), (806, 248, TEAL), (840, 300, YELLOW), (738, 342, PURPLE),
-            (792, 376, RED), (862, 260, PINK), (886, 244, TEAL), (802, 432, YELLOW),
-            (756, 472, TEAL), (782, 524, RED), (862, 506, PINK), (932, 436, YELLOW),
-            (938, 380, RED), (956, 452, TEAL), (890, 346, YELLOW), (958, 488, PURPLE),
-            (904, 560, RED), (846, 588, TEAL), (762, 592, YELLOW), (978, 412, PINK),
-            (934, 542, YELLOW), (820, 342, PINK), (724, 296, YELLOW), (748, 406, RED),
-            (878, 468, TEAL), (966, 350, YELLOW), (888, 602, PINK), (804, 628, RED)]
+    bits = [(768, 286, RED), (806, 248, TEAL), (738, 342, PURPLE),
+            (760, 376, RED), (862, 260, PINK), (886, 244, TEAL),
+            (756, 472, TEAL), (782, 524, RED), (956, 452, TEAL),
+            (958, 488, PURPLE), (904, 560, RED), (846, 588, TEAL),
+            (762, 592, YELLOW), (978, 412, PINK), (934, 542, YELLOW),
+            (724, 296, YELLOW), (748, 406, RED), (966, 350, YELLOW),
+            (888, 604, PINK), (804, 630, RED)]
     for i, (x, y, col) in enumerate(bits):
         if i % 3 == 0:
             r = 10
